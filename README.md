@@ -108,11 +108,4 @@ fromTheOtherSide/
 - **Vanilla JavaScript**: Client-side functionality
 - **HTML/CSS**: Frontend interface
 
-## Author
-
-Tom Chant
-
-## License
-
-ISC
 
